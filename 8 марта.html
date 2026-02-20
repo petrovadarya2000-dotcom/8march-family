@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С 8 Марта!</title>
+    <style>
+        /* Основные настройки фона и текста */
+        body {
+            background-color: #fce4ec; /* Светло-нежно-розовый */
+            color: #5d4037; /* Мягкий коричневый, приятный для глаз */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Контейнер-открытка */
+        .card {
+            background: rgba(255, 255, 255, 0.6); /* Полупрозрачный белый */
+            backdrop-filter: blur(10px); /* Эффект размытия (стекло) */
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            max-width: 600px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            margin-top: 50px;
+            animation: fadeIn 2s ease-in;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #d81b60; /* Акцентный розовый для заголовка */
+            margin-bottom: 20px;
+        }
+
+        .photo-frame {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 20px;
+            border: 8px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+
+        .audio-section {
+            margin-top: 30px;
+            background: #f8bbd0;
+            padding: 15px;
+            border-radius: 50px;
+        }
+
+        /* Анимация появления */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Декор: сердечки */
+        .heart {
+            color: #f06292;
+            font-size: 24px;
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="heart">♥</div>
+        <h1>Любимая семья!</h1>
+        <p style="font-size: 1.2em; line-height: 1.6;">
+            Поздравляю вас с Международным женским днем! <br>
+            Пусть каждый день будет наполнен теплом, улыбками и весенним настроением.
+        </p>
+
+        <img src="Woman’s Day Poster.jpg" alt="Наша семья" class="photo-frame">
+
+        <div class="audio-section">
+            <p>Нажмите Play для настроения:</p>
+            <audio controls>
+                <source src="George Michael - Careless Whisper.mp3" type="audio/mpeg">
+                Ваш браузер не поддерживает аудио.
+            </audio>
+        </div>
+        
+        <p style="margin-top: 20px; font-style: italic;">С любовью, [Жена, Мать, Сын ну или просто Даша]</p>
+    </div>
+
+</body>
+</html>
